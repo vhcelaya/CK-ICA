@@ -3,626 +3,709 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Indice de Carne Asada - Abril 2026</title>
+<title>Índice de Carne Asada — Abril 2026</title>
+<meta property="og:title" content="Índice de Carne Asada — Abril 2026">
+<meta property="og:description" content="La carne asada para 4 personas cuesta $598 en promedio en el noroeste de México. Cd. Juárez es la ciudad más cara ($668) y Apodaca la más barata ($558).">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vhcelaya.github.io/CK-ICA/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Índice de Carne Asada — Abril 2026">
+<meta name="twitter:description" content="¿Cuánto cuesta hacer una carne asada en el noroeste de México? El ICA lo mide cada mes.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Inter', sans-serif;
+  background: #0D0D0D;
+  background: radial-gradient(ellipse at center, #1A1210 0%, #0D0D0D 50%);
+  color: #E8E0D8;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+.container {
+  max-width: 420px;
+  width: 100%;
+  margin: 0 auto;
+}
 
-  * { margin: 0; padding: 0; box-sizing: border-box; }
+/* HEADER */
+.header {
+  background: linear-gradient(135deg, #C4410A, #E85D26, #F2994A);
+  padding: 24px 20px 40px;
+  position: relative;
+}
+.header::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 40px;
+  background: linear-gradient(to bottom, transparent, #0D0D0D);
+}
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.header-brand {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: rgba(255,255,255,0.9);
+}
+.header-date {
+  font-size: 11px;
+  font-weight: 600;
+  background: rgba(0,0,0,0.2);
+  padding: 4px 12px;
+  border-radius: 20px;
+  color: #fff;
+}
+.header-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff;
+  line-height: 1.1;
+}
+.header-title span {
+  display: block;
+  font-size: 32px;
+  font-weight: 900;
+  letter-spacing: -0.5px;
+}
+.header-subtitle {
+  font-size: 12px;
+  color: rgba(255,255,255,0.85);
+  margin-top: 8px;
+  line-height: 1.4;
+}
 
-  body {
-    font-family: 'Inter', sans-serif;
-    background: #0D0D0D;
-    color: #F5F0EB;
-    min-height: 100vh;
-  }
+/* INTRO SECTION */
+.intro-section {
+  padding: 16px 16px 0;
+}
+.intro-card {
+  background: #1E1A16;
+  border-left: 3px solid #F2994A;
+  border-radius: 0 8px 8px 0;
+  padding: 16px;
+}
+.intro-icon {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+.intro-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #F2994A;
+  margin-bottom: 8px;
+}
+.intro-text {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #B8AFA6;
+}
 
-  .infographic {
-    max-width: 420px;
-    margin: 0 auto;
-    background: linear-gradient(180deg, #1A1210 0%, #0D0D0D 100%);
-    overflow: hidden;
-    position: relative;
-  }
+/* SECTIONS */
+.section { padding: 16px; }
+.section-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #8A8078;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
 
-  /* HEADER */
-  .header {
-    background: linear-gradient(135deg, #C4410A 0%, #E85D26 50%, #F2994A 100%);
-    padding: 32px 24px 28px;
-    position: relative;
-    overflow: hidden;
-  }
-  .header::after {
-    content: '';
-    position: absolute;
-    bottom: -2px;
-    left: 0;
-    right: 0;
-    height: 40px;
-    background: linear-gradient(180deg, transparent, #1A1210);
-  }
-  .header-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    margin-bottom: 16px;
-  }
-  .brand {
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    opacity: 0.85;
-  }
-  .edition {
-    font-size: 10px;
-    font-weight: 600;
-    background: rgba(0,0,0,0.2);
-    padding: 4px 10px;
-    border-radius: 20px;
-  }
-  .header h1 {
-    font-size: 28px;
-    font-weight: 900;
-    line-height: 1.05;
-    margin-bottom: 4px;
-    text-transform: uppercase;
-    letter-spacing: -0.5px;
-  }
-  .header h1 span {
-    display: block;
-    font-size: 42px;
-    letter-spacing: -1px;
-  }
-  .header-sub {
-    font-size: 11px;
-    font-weight: 500;
-    opacity: 0.85;
-    margin-top: 6px;
-  }
+/* BIG NUMBER */
+.big-number-card {
+  background: #1A1714;
+  border: 1px solid #2A2520;
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+}
+.big-number {
+  font-size: 56px;
+  font-weight: 900;
+  background: linear-gradient(180deg, #FFFFFF, #F2994A);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1;
+}
+.big-number-context {
+  font-size: 13px;
+  color: #8A8078;
+  margin-top: 4px;
+}
+.big-number-badge {
+  display: inline-block;
+  margin-top: 10px;
+  background: rgba(242,153,74,0.15);
+  color: #F2994A;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 4px 14px;
+  border-radius: 20px;
+}
 
-  /* BIG NUMBER SECTION */
-  .big-number-section {
-    padding: 28px 24px 20px;
-    text-align: center;
-    position: relative;
-  }
-  .big-number-label {
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 2.5px;
-    text-transform: uppercase;
-    color: #F2994A;
-    margin-bottom: 4px;
-  }
-  .big-number {
-    font-size: 64px;
-    font-weight: 900;
-    letter-spacing: -3px;
-    line-height: 1;
-    background: linear-gradient(180deg, #FFFFFF 0%, #F2994A 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-  }
-  .big-number-context {
-    font-size: 11px;
-    color: #999;
-    margin-top: 6px;
-  }
-  .big-number-context strong {
-    color: #F2994A;
-  }
-  .change-badge {
-    display: inline-block;
-    background: #2D1A0E;
-    color: #F2994A;
-    font-size: 13px;
-    font-weight: 700;
-    padding: 4px 14px;
-    border-radius: 20px;
-    margin-top: 10px;
-    border: 1px solid rgba(242,153,74,0.3);
-  }
-  .change-badge.negative { color: #4CAF50; border-color: rgba(76,175,80,0.3); background: #0E2D1A; }
+/* STATS ROW */
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  padding: 0 16px 16px;
+}
+.stat-card {
+  background: #1A1714;
+  border: 1px solid #2A2520;
+  border-radius: 10px;
+  padding: 14px 10px;
+  text-align: center;
+}
+.stat-value {
+  font-size: 22px;
+  font-weight: 800;
+  color: #F2994A;
+}
+.stat-label {
+  font-size: 10px;
+  color: #8A8078;
+  margin-top: 4px;
+  line-height: 1.3;
+}
 
-  /* STATS ROW */
-  .stats-row {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 8px;
-    padding: 0 16px 20px;
-  }
-  .stat-card {
-    background: #1A1714;
-    border-radius: 12px;
-    padding: 14px 10px;
-    text-align: center;
-    border: 1px solid #2A2520;
-  }
-  .stat-value {
-    font-size: 20px;
-    font-weight: 800;
-    color: #FFF;
-    line-height: 1;
-  }
-  .stat-value.up { color: #FF6B4A; }
-  .stat-value.down { color: #4CAF50; }
-  .stat-label {
-    font-size: 9px;
-    font-weight: 600;
-    color: #777;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-    margin-top: 5px;
-    line-height: 1.3;
-  }
+/* INSIGHT */
+.insight-card {
+  background: #1A1714;
+  border-left: 3px solid #F2994A;
+  border-radius: 0 10px 10px 0;
+  padding: 16px;
+  margin: 0 16px 16px;
+}
+.insight-card p {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #C8BFB6;
+  font-style: italic;
+}
 
-  /* SECTION DIVIDERS */
-  .section-title {
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 2.5px;
-    text-transform: uppercase;
-    color: #F2994A;
-    padding: 20px 24px 12px;
-  }
-  .divider {
-    height: 1px;
-    background: linear-gradient(90deg, transparent, #2A2520, transparent);
-    margin: 0 24px;
-  }
+/* CHART */
+.chart-section {
+  padding: 16px;
+}
+.chart-card {
+  background: #1A1714;
+  border: 1px solid #2A2520;
+  border-radius: 12px;
+  padding: 16px;
+}
+.chart-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #E8E0D8;
+  margin-bottom: 12px;
+}
+.chart-svg { width: 100%; height: auto; }
 
-  /* CITY RANKING */
-  .city-ranking {
-    padding: 0 20px 12px;
-  }
-  .city-row {
-    display: flex;
-    align-items: center;
-    padding: 5px 4px;
-    gap: 8px;
-  }
-  .city-rank {
-    font-size: 10px;
-    font-weight: 800;
-    color: #555;
-    width: 16px;
-    text-align: right;
-    flex-shrink: 0;
-  }
-  .city-name {
-    font-size: 11px;
-    font-weight: 600;
-    width: 100px;
-    flex-shrink: 0;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-  .city-bar-container {
-    flex: 1;
-    height: 18px;
-    background: #1A1714;
-    border-radius: 4px;
-    position: relative;
-    overflow: hidden;
-  }
-  .city-bar {
-    height: 100%;
-    border-radius: 4px;
-    position: relative;
-    transition: width 0.5s ease;
-  }
-  .city-price {
-    font-size: 10px;
-    font-weight: 700;
-    width: 48px;
-    text-align: right;
-    flex-shrink: 0;
-  }
-  .city-var {
-    font-size: 9px;
-    font-weight: 700;
-    width: 42px;
-    text-align: right;
-    flex-shrink: 0;
-  }
-  .city-var.up { color: #FF6B4A; }
-  .city-var.down { color: #4CAF50; }
+/* RANKING */
+.ranking-section { padding: 0 16px 16px; }
+.ranking-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #E8E0D8;
+  margin-bottom: 12px;
+}
+.rank-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 6px;
+  font-size: 11px;
+}
+.rank-num {
+  width: 22px;
+  font-weight: 700;
+  color: #8A8078;
+  flex-shrink: 0;
+  text-align: right;
+  margin-right: 8px;
+}
+.rank-city {
+  width: 100px;
+  flex-shrink: 0;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.rank-bar-wrap {
+  flex: 1;
+  height: 14px;
+  background: #2A2520;
+  border-radius: 4px;
+  margin: 0 8px;
+  overflow: hidden;
+}
+.rank-bar {
+  height: 100%;
+  border-radius: 4px;
+  min-width: 2px;
+}
+.rank-price {
+  width: 50px;
+  text-align: right;
+  font-weight: 700;
+  flex-shrink: 0;
+  color: #E8E0D8;
+}
+.rank-mom {
+  width: 52px;
+  text-align: right;
+  font-weight: 600;
+  flex-shrink: 0;
+  font-size: 10px;
+}
+.rank-positive { color: #FF6B4A; }
+.rank-negative { color: #4CAF50; }
+.rank-city-hot { color: #FF6B4A; }
+.rank-city-cool { color: #4CAF50; }
 
-  /* Highlight rows */
-  .city-row.most-expensive .city-name { color: #FF6B4A; }
-  .city-row.cheapest .city-name { color: #4CAF50; }
+.avg-line {
+  display: flex;
+  align-items: center;
+  margin: 10px 0;
+  font-size: 11px;
+  font-weight: 700;
+  color: #F2994A;
+}
+.avg-line-dash {
+  flex: 1;
+  border-top: 2px dashed #F2994A;
+  opacity: 0.4;
+  margin: 0 8px;
+}
 
-  /* PRODUCT SECTION */
-  .product-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 8px;
-    padding: 0 16px 20px;
-  }
-  .product-card {
-    background: #1A1714;
-    border-radius: 12px;
-    padding: 12px;
-    border: 1px solid #2A2520;
-    position: relative;
-    overflow: hidden;
-  }
-  .product-card.hot::before {
-    content: '';
-    position: absolute;
-    top: 0; left: 0; right: 0;
-    height: 2px;
-    background: linear-gradient(90deg, #FF6B4A, #F2994A);
-  }
-  .product-card.cool::before {
-    content: '';
-    position: absolute;
-    top: 0; left: 0; right: 0;
-    height: 2px;
-    background: linear-gradient(90deg, #4CAF50, #81C784);
-  }
-  .product-emoji {
-    font-size: 18px;
-    margin-bottom: 4px;
-  }
-  .product-name {
-    font-size: 10px;
-    font-weight: 700;
-    color: #999;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-    margin-bottom: 6px;
-  }
-  .product-price {
-    font-size: 18px;
-    font-weight: 800;
-    line-height: 1;
-  }
-  .product-change {
-    font-size: 11px;
-    font-weight: 700;
-    margin-top: 4px;
-  }
-  .product-change.up { color: #FF6B4A; }
-  .product-change.down { color: #4CAF50; }
-  .product-change.neutral { color: #777; }
-  .product-trend {
-    font-size: 9px;
-    color: #555;
-    margin-top: 2px;
-  }
+/* PRODUCTS GRID */
+.products-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding: 0 16px 16px;
+}
+.product-card {
+  background: #1A1714;
+  border: 1px solid #2A2520;
+  border-radius: 10px;
+  padding: 12px;
+  border-top: 3px solid transparent;
+}
+.product-card.hot { border-top-color: #FF6B4A; }
+.product-card.cool { border-top-color: #4CAF50; }
+.product-card.neutral { border-top-color: #C9A878; }
+.product-emoji { font-size: 20px; }
+.product-name {
+  font-size: 11px;
+  font-weight: 700;
+  color: #E8E0D8;
+  margin-top: 4px;
+}
+.product-price {
+  font-size: 18px;
+  font-weight: 800;
+  color: #F2994A;
+  margin-top: 2px;
+}
+.product-change {
+  font-size: 11px;
+  font-weight: 700;
+  margin-top: 2px;
+}
+.product-change.up { color: #FF6B4A; }
+.product-change.down { color: #4CAF50; }
+.product-change.flat { color: #8A8078; }
+.product-trend {
+  font-size: 9px;
+  color: #8A8078;
+  margin-top: 4px;
+  line-height: 1.3;
+}
 
-  /* IAI SECTION */
-  .iai-section {
-    padding: 0 16px 20px;
-  }
-  .iai-row {
-    display: flex;
-    align-items: center;
-    padding: 6px 8px;
-    gap: 8px;
-    border-radius: 8px;
-  }
-  .iai-row:nth-child(odd) {
-    background: rgba(26,23,20,0.5);
-  }
-  .iai-state {
-    font-size: 11px;
-    font-weight: 600;
-    width: 90px;
-    flex-shrink: 0;
-  }
-  .iai-bar-wrap {
-    flex: 1;
-    height: 14px;
-    background: #1A1714;
-    border-radius: 3px;
-    overflow: hidden;
-  }
-  .iai-bar {
-    height: 100%;
-    border-radius: 3px;
-  }
-  .iai-value {
-    font-size: 10px;
-    font-weight: 700;
-    width: 50px;
-    text-align: right;
-    flex-shrink: 0;
-  }
-  .iai-iai {
-    font-size: 10px;
-    font-weight: 800;
-    width: 36px;
-    text-align: right;
-    flex-shrink: 0;
-  }
+/* IAI SECTION */
+.iai-section { padding: 0 16px 16px; }
+.iai-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #E8E0D8;
+  margin-bottom: 4px;
+}
+.iai-subtitle {
+  font-size: 10px;
+  color: #8A8078;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+.iai-header-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 6px;
+  font-size: 9px;
+  font-weight: 700;
+  color: #8A8078;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.iai-header-state { width: 80px; flex-shrink: 0; }
+.iai-header-bar { flex: 1; margin: 0 8px; }
+.iai-header-pct { width: 44px; text-align: right; flex-shrink: 0; }
+.iai-header-iai { width: 36px; text-align: right; flex-shrink: 0; }
+.iai-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 5px;
+  font-size: 11px;
+}
+.iai-state {
+  width: 80px;
+  flex-shrink: 0;
+  font-weight: 600;
+}
+.iai-bar-wrap {
+  flex: 1;
+  height: 12px;
+  background: #2A2520;
+  border-radius: 4px;
+  margin: 0 8px;
+  overflow: hidden;
+}
+.iai-bar {
+  height: 100%;
+  border-radius: 4px;
+}
+.iai-pct {
+  width: 44px;
+  text-align: right;
+  font-weight: 700;
+  flex-shrink: 0;
+  color: #E8E0D8;
+}
+.iai-val {
+  width: 36px;
+  text-align: right;
+  font-weight: 700;
+  flex-shrink: 0;
+  font-size: 10px;
+}
+.iai-hot { color: #FF6B4A; }
+.iai-cool { color: #4CAF50; }
 
-  /* TREND SECTION */
-  .trend-section {
-    padding: 0 16px 24px;
-  }
-  .trend-chart {
-    background: #1A1714;
-    border: 1px solid #2A2520;
-    border-radius: 12px;
-    padding: 16px;
-    position: relative;
-  }
-  .trend-svg {
-    width: 100%;
-    height: 140px;
-  }
-  .trend-months {
-    display: flex;
-    justify-content: space-between;
-    padding: 8px 0 0;
-  }
-  .trend-month {
-    font-size: 8px;
-    font-weight: 600;
-    color: #555;
-    text-transform: uppercase;
-  }
-
-  /* FOOTER */
-  .footer {
-    padding: 20px 24px 28px;
-    border-top: 1px solid #2A2520;
-    text-align: center;
-  }
-  .footer-brand {
-    font-size: 12px;
-    font-weight: 800;
-    color: #F2994A;
-    letter-spacing: 1px;
-    margin-bottom: 4px;
-  }
-  .footer-sub {
-    font-size: 9px;
-    color: #555;
-    line-height: 1.5;
-  }
-  .footer-method {
-    font-size: 8px;
-    color: #444;
-    margin-top: 8px;
-    line-height: 1.4;
-  }
-
-  /* INSIGHT CALLOUT */
-  .insight {
-    margin: 0 16px 16px;
-    padding: 14px 16px;
-    background: linear-gradient(135deg, #2D1A0E, #1A1714);
-    border-radius: 12px;
-    border-left: 3px solid #F2994A;
-  }
-  .insight-icon {
-    font-size: 14px;
-    margin-bottom: 4px;
-  }
-  .insight-text {
-    font-size: 12px;
-    font-weight: 500;
-    line-height: 1.5;
-    color: #CCC;
-  }
-  .insight-text strong {
-    color: #F2994A;
-  }
+/* FOOTER */
+.footer {
+  padding: 24px 16px 32px;
+  text-align: center;
+  border-top: 1px solid #2A2520;
+  margin: 0 16px;
+}
+.footer-brand {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #F2994A;
+  margin-bottom: 4px;
+}
+.footer-index {
+  font-size: 11px;
+  color: #8A8078;
+  margin-bottom: 12px;
+}
+.footer-method {
+  font-size: 10px;
+  color: #6A6058;
+  line-height: 1.5;
+}
 </style>
 </head>
 <body>
-<div class="infographic">
+<div class="container">
 
-  <!-- HEADER -->
+  <!-- 1. HEADER -->
   <div class="header">
     <div class="header-top">
-      <div class="brand">Celaya Kapital</div>
-      <div class="edition">Abril 2026</div>
+      <div class="header-brand">CELAYA KAPITAL</div>
+      <div class="header-date">Abril 2026</div>
     </div>
-    <h1>Indice de<span>Carne Asada</span></h1>
-    <div class="header-sub">Inflacion mensual en el Noroeste de Mexico. 9 estados, 18 ciudades.</div>
+    <div class="header-title">
+      ÍNDICE DE
+      <span>CARNE ASADA</span>
+    </div>
+    <div class="header-subtitle">Inflación mensual en el Noroeste de México. 9 estados, 18 ciudades.</div>
   </div>
 
-  <!-- BIG NUMBER -->
-  <div class="big-number-section">
-    <div class="big-number-label">Canasta Basica de Carne Asada</div>
-    <div class="big-number">$598</div>
-    <div class="big-number-context">Promedio nacional para <strong>4 personas</strong></div>
-    <div class="change-badge">+3.46% vs marzo</div>
+  <!-- 2. INTRO SECTION -->
+  <div class="intro-section">
+    <div class="intro-card">
+      <div class="intro-icon">🥩🔥</div>
+      <div class="intro-title">¿Qué es el Índice de Carne Asada?</div>
+      <div class="intro-text">En 1986, The Economist creó el Big Mac Index para medir el poder adquisitivo comparando el precio de una hamburguesa en diferentes países. Nosotros hicimos lo mismo, pero con lo que realmente importa en el norte de México: la carne asada. Cada mes medimos el costo de hacer una carne asada para 4 personas en 18 ciudades del noroeste. La canasta incluye carne, tortillas de harina, cebollitas cambray, chile jalapeño, cerveza, carbón, limón y sal. ¿El objetivo? Medir la inflación real, la que se siente en el patio de tu casa.</div>
+    </div>
   </div>
 
-  <!-- KEY STATS -->
+  <!-- 3. BIG NUMBER -->
+  <div class="section">
+    <div class="section-label">CANASTA BÁSICA DE CARNE ASADA</div>
+    <div class="big-number-card">
+      <div class="big-number">$598</div>
+      <div class="big-number-context">Promedio nacional para 4 personas</div>
+      <div class="big-number-badge">+3.46% vs marzo</div>
+    </div>
+  </div>
+
+  <!-- 4. STATS ROW -->
   <div class="stats-row">
     <div class="stat-card">
-      <div class="stat-value up">+6.7%</div>
-      <div class="stat-label">Inflacion<br>acumulada</div>
+      <div class="stat-value">+6.7%</div>
+      <div class="stat-label">Inflación acumulada</div>
     </div>
     <div class="stat-card">
       <div class="stat-value">8</div>
-      <div class="stat-label">Meses de<br>medicion</div>
+      <div class="stat-label">Meses de medición</div>
     </div>
     <div class="stat-card">
       <div class="stat-value">$119</div>
-      <div class="stat-label">Diferencia<br>cara vs barata</div>
+      <div class="stat-label">Diferencia cara vs barata</div>
     </div>
   </div>
 
-  <div class="divider"></div>
-
-  <!-- INSIGHT -->
-  <div class="insight">
-    <div class="insight-text">
-      En Nayarit, una familia destina <strong>2.66% de su ingreso</strong> a una sola carne asada. En Nuevo Leon, solo el <strong>1.43%</strong>. La misma tradicion, casi el doble de esfuerzo economico.
-    </div>
+  <!-- 5. INSIGHT CALLOUT -->
+  <div class="insight-card">
+    <p>En Nayarit, una familia destina 2.66% de su ingreso a una sola carne asada. En Nuevo León, solo el 1.43%. La misma tradición, casi el doble de esfuerzo económico.</p>
   </div>
 
-  <!-- TREND CHART -->
-  <div class="section-title">Tendencia Nacional (CBCA Promedio)</div>
-  <div class="trend-section">
-    <div class="trend-chart">
-      <svg class="trend-svg" viewBox="0 0 370 140">
-        <!-- Grid lines -->
-        <line x1="0" y1="20" x2="370" y2="20" stroke="#2A2520" stroke-width="0.5"/>
-        <line x1="0" y1="50" x2="370" y2="50" stroke="#2A2520" stroke-width="0.5"/>
-        <line x1="0" y1="80" x2="370" y2="80" stroke="#2A2520" stroke-width="0.5"/>
-        <line x1="0" y1="110" x2="370" y2="110" stroke="#2A2520" stroke-width="0.5"/>
-        <!-- Labels -->
-        <text x="370" y="18" fill="#555" font-size="8" text-anchor="end">$600</text>
-        <text x="370" y="48" fill="#555" font-size="8" text-anchor="end">$585</text>
-        <text x="370" y="78" fill="#555" font-size="8" text-anchor="end">$570</text>
-        <text x="370" y="108" fill="#555" font-size="8" text-anchor="end">$555</text>
-        <!-- Area fill -->
-        <path d="M10,110 L63,78 L116,88 L169,60 L222,45 L275,70 L328,60 L355,10 L355,130 L10,130 Z"
-              fill="url(#areaGrad)" opacity="0.3"/>
-        <!-- Line -->
-        <path d="M10,110 L63,78 L116,88 L169,60 L222,45 L275,70 L328,60 L355,10"
-              fill="none" stroke="#F2994A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-        <!-- Dots -->
-        <circle cx="10" cy="110" r="3" fill="#F2994A"/>
-        <circle cx="63" cy="78" r="3" fill="#F2994A"/>
-        <circle cx="116" cy="88" r="3" fill="#F2994A"/>
-        <circle cx="169" cy="60" r="3" fill="#F2994A"/>
-        <circle cx="222" cy="45" r="3" fill="#F2994A"/>
-        <circle cx="275" cy="70" r="3" fill="#F2994A"/>
-        <circle cx="328" cy="60" r="3" fill="#F2994A"/>
-        <circle cx="355" cy="10" r="4.5" fill="#FF6B4A" stroke="#0D0D0D" stroke-width="2"/>
-        <!-- Current label -->
-        <text x="355" y="28" fill="#FF6B4A" font-size="10" font-weight="800" text-anchor="middle">$598</text>
+  <!-- 6. TREND CHART -->
+  <div class="chart-section">
+    <div class="chart-card">
+      <div class="chart-title">Tendencia CBCA promedio nacional</div>
+      <svg class="chart-svg" viewBox="0 0 370 140" xmlns="http://www.w3.org/2000/svg">
         <defs>
           <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#F2994A" stop-opacity="0.4"/>
-            <stop offset="100%" stop-color="#F2994A" stop-opacity="0"/>
+            <stop offset="0%" stop-color="#F2994A" stop-opacity="0.3"/>
+            <stop offset="100%" stop-color="#F2994A" stop-opacity="0.02"/>
           </linearGradient>
         </defs>
+        <!-- Grid lines -->
+        <line x1="10" y1="20" x2="355" y2="20" stroke="#2A2520" stroke-width="0.5"/>
+        <line x1="10" y1="42.5" x2="355" y2="42.5" stroke="#2A2520" stroke-width="0.5"/>
+        <line x1="10" y1="65" x2="355" y2="65" stroke="#2A2520" stroke-width="0.5"/>
+        <line x1="10" y1="87.5" x2="355" y2="87.5" stroke="#2A2520" stroke-width="0.5"/>
+        <line x1="10" y1="110" x2="355" y2="110" stroke="#2A2520" stroke-width="0.5"/>
+        <!-- Grid labels -->
+        <text x="365" y="23" fill="#6A6058" font-size="8" font-family="Inter">$600</text>
+        <text x="365" y="68" fill="#6A6058" font-size="8" font-family="Inter">$578</text>
+        <text x="365" y="113" fill="#6A6058" font-size="8" font-family="Inter">$555</text>
+        <!-- Area fill -->
+        <polygon points="10,99.08 59.29,60.36 108.57,79.62 157.86,76.24 207.14,54.12 256.43,78.36 305.71,63.56 355,23.54 355,110 10,110" fill="url(#areaGrad)"/>
+        <!-- Line -->
+        <polyline points="10,99.08 59.29,60.36 108.57,79.62 157.86,76.24 207.14,54.12 256.43,78.36 305.71,63.56 355,23.54" fill="none" stroke="#F2994A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Dots -->
+        <circle cx="10" cy="99.08" r="3" fill="#1A1714" stroke="#F2994A" stroke-width="1.5"/>
+        <circle cx="59.29" cy="60.36" r="3" fill="#1A1714" stroke="#F2994A" stroke-width="1.5"/>
+        <circle cx="108.57" cy="79.62" r="3" fill="#1A1714" stroke="#F2994A" stroke-width="1.5"/>
+        <circle cx="157.86" cy="76.24" r="3" fill="#1A1714" stroke="#F2994A" stroke-width="1.5"/>
+        <circle cx="207.14" cy="54.12" r="3" fill="#1A1714" stroke="#F2994A" stroke-width="1.5"/>
+        <circle cx="256.43" cy="78.36" r="3" fill="#1A1714" stroke="#F2994A" stroke-width="1.5"/>
+        <circle cx="305.71" cy="63.56" r="3" fill="#1A1714" stroke="#F2994A" stroke-width="1.5"/>
+        <circle cx="355" cy="23.54" r="4.5" fill="#F2994A" stroke="#fff" stroke-width="1.5"/>
+        <!-- Month labels -->
+        <text x="10" y="126" fill="#8A8078" font-size="8" font-family="Inter" text-anchor="middle">Sep</text>
+        <text x="59.29" y="126" fill="#8A8078" font-size="8" font-family="Inter" text-anchor="middle">Oct</text>
+        <text x="108.57" y="126" fill="#8A8078" font-size="8" font-family="Inter" text-anchor="middle">Nov</text>
+        <text x="157.86" y="126" fill="#8A8078" font-size="8" font-family="Inter" text-anchor="middle">Dic</text>
+        <text x="207.14" y="126" fill="#8A8078" font-size="8" font-family="Inter" text-anchor="middle">Ene</text>
+        <text x="256.43" y="126" fill="#8A8078" font-size="8" font-family="Inter" text-anchor="middle">Feb</text>
+        <text x="305.71" y="126" fill="#8A8078" font-size="8" font-family="Inter" text-anchor="middle">Mar</text>
+        <text x="355" y="126" fill="#F2994A" font-size="8" font-family="Inter" font-weight="700" text-anchor="middle">Abr</text>
+        <!-- Value labels -->
+        <text x="10" y="94" fill="#8A8078" font-size="7" font-family="Inter" text-anchor="middle">$560</text>
+        <text x="355" y="18" fill="#F2994A" font-size="8" font-family="Inter" font-weight="700" text-anchor="middle">$598</text>
       </svg>
-      <div class="trend-months">
-        <span class="trend-month">Sep 25</span>
-        <span class="trend-month">Oct</span>
-        <span class="trend-month">Nov</span>
-        <span class="trend-month">Dic</span>
-        <span class="trend-month">Ene 26</span>
-        <span class="trend-month">Feb</span>
-        <span class="trend-month">Mar</span>
-        <span class="trend-month">Abr</span>
-      </div>
     </div>
   </div>
 
-  <div class="divider"></div>
+  <!-- 7. RANKING DE CIUDADES -->
+  <div class="ranking-section">
+    <div class="section-label">RANKING DE CIUDADES</div>
+    <div class="ranking-title">Costo de la canasta — Abril 2026</div>
 
-  <!-- CITY RANKING -->
-  <div class="section-title">Ranking de Ciudades, Abril 2026</div>
-  <div class="city-ranking">
-    <div class="city-row most-expensive">
-      <span class="city-rank">1</span>
-      <span class="city-name">Cd. Juarez</span>
-      <div class="city-bar-container"><div class="city-bar" style="width:100%;background:linear-gradient(90deg,#FF6B4A,#F2994A)"></div></div>
-      <span class="city-price">$668</span>
-      <span class="city-var up">+9.8%</span>
+    <!-- 1. Cd. Juárez -->
+    <div class="rank-row">
+      <div class="rank-num">1</div>
+      <div class="rank-city rank-city-hot">Cd. Juárez</div>
+      <div class="rank-bar-wrap"><div class="rank-bar" style="width:100%;background:linear-gradient(90deg,#FF6B4A,#F2994A)"></div></div>
+      <div class="rank-price">$668.02</div>
+      <div class="rank-mom rank-positive">+11.74%</div>
     </div>
-    <div class="city-row most-expensive">
-      <span class="city-rank">2</span>
-      <span class="city-name">Tepic</span>
-      <div class="city-bar-container"><div class="city-bar" style="width:95%;background:linear-gradient(90deg,#FF6B4A,#F2994A)"></div></div>
-      <span class="city-price">$662</span>
-      <span class="city-var up">+6.2%</span>
+    <!-- 2. Tepic -->
+    <div class="rank-row">
+      <div class="rank-num">2</div>
+      <div class="rank-city rank-city-hot">Tepic</div>
+      <div class="rank-bar-wrap"><div class="rank-bar" style="width:94.7%;background:linear-gradient(90deg,#FF6B4A,#F2994A)"></div></div>
+      <div class="rank-price">$662.24</div>
+      <div class="rank-mom rank-positive">+8.45%</div>
     </div>
-    <div class="city-row most-expensive">
-      <span class="city-rank">3</span>
-      <span class="city-name">B. Banderas</span>
-      <div class="city-bar-container"><div class="city-bar" style="width:93%;background:linear-gradient(90deg,#F2994A,#E0A060)"></div></div>
-      <span class="city-price">$661</span>
-      <span class="city-var up">+6.7%</span>
+    <!-- 3. Bahía de Banderas -->
+    <div class="rank-row">
+      <div class="rank-num">3</div>
+      <div class="rank-city rank-city-hot">B. Banderas</div>
+      <div class="rank-bar-wrap"><div class="rank-bar" style="width:93.6%;background:linear-gradient(90deg,#FF6B4A,#F2994A)"></div></div>
+      <div class="rank-price">$660.99</div>
+      <div class="rank-mom rank-positive">+5.07%</div>
     </div>
-    <div class="city-row">
-      <span class="city-rank">4</span>
-      <span class="city-name">Culiacan</span>
-      <div class="city-bar-container"><div class="city-bar" style="width:73%;background:#E0A060"></div></div>
-      <span class="city-price">$637</span>
-      <span class="city-var up">+13.5%</span>
+    <!-- 4. Culiacán -->
+    <div class="rank-row">
+      <div class="rank-num">4</div>
+      <div class="rank-city">Culiacán</div>
+      <div class="rank-bar-wrap"><div class="rank-bar" style="width:72.0%;background:#E0A060"></div></div>
+      <div class="rank-price">$637.29</div>
+      <div class="rank-mom rank-positive">+13.94%</div>
     </div>
-    <div class="city-row">
-      <span class="city-rank">5</span>
-      <span class="city-name">La Paz</span>
-      <div class="city-bar-container"><div class="city-bar" style="width:68%;background:#E0A060"></div></div>
-      <span class="city-price">$632</span>
-      <span class="city-var up">+12.4%</span>
+    <!-- 5. La Paz -->
+    <div class="rank-row">
+      <div class="rank-num">5</div>
+      <div class="rank-city">La Paz</div>
+      <div class="rank-bar-wrap"><div class="rank-bar" style="width:67.2%;background:#E0A060"></div></div>
+      <div class="rank-price">$631.91</div>
+      <div class="rank-mom rank-positive">+13.05%</div>
     </div>
-    <div class="city-row">
-      <span class="city-rank">6</span>
-      <span class="city-name">Los Cabos</span>
-      <div class="city-bar-container"><div class="city-bar" style="width:67%;background:#C9A878"></div></div>
-      <span class="city-price">$631</span>
-      <span class="city-var up">+14.5%</span>
+    <!-- 6. Los Cabos -->
+    <div class="rank-row">
+      <div class="rank-num">6</div>
+      <div class="rank-city">Los Cabos</div>
+      <div class="rank-bar-wrap"><div class="rank-bar" style="width:66.8%;background:#E0A060"></div></div>
+      <div class="rank-price">$631.49</div>
+      <div class="rank-mom rank-positive">+11.88%</div>
     </div>
-    <div class="city-row">
-      <span class="city-rank">7</span>
-      <span class="city-name">Cd. Obregon</span>
-      <div class="city-bar-container"><div class="city-bar" style="width:64%;background:#C9A878"></div></div>
-      <span class="city-price">$629</span>
-      <span class="city-var up">+4.1%</span>
+    <!-- 7. Cd. Obregón -->
+    <div class="rank-row">
+      <div class="rank-num">7</div>
+      <div class="rank-city">Cd. Obregón</div>
+      <div class="rank-bar-wrap"><div class="rank-bar" style="width:64.3%;background:#E0A060"></div></div>
+      <div class="rank-price">$628.74</div>
+      <div class="rank-mom rank-positive">+4.98%</div>
     </div>
-    <div class="city-row" style="padding:2px 4px">
-      <span class="city-rank" style="color:#F2994A">...</span>
-      <span class="city-name" style="color:#555;font-size:9px">PROMEDIO NACIONAL</span>
-      <div class="city-bar-container" style="background:transparent;border:1px dashed #F2994A30"></div>
-      <span class="city-price" style="color:#F2994A">$598</span>
-      <span class="city-var" style="color:#F2994A">+3.5%</span>
+
+    <!-- PROMEDIO NACIONAL -->
+    <div class="avg-line">
+      <span>PROMEDIO</span>
+      <div class="avg-line-dash"></div>
+      <span>$598.23</span>
+      <span style="margin-left:6px;font-size:10px">+3.46%</span>
     </div>
-    <div class="city-row">
-      <span class="city-rank">12</span>
-      <span class="city-name">Hermosillo</span>
-      <div class="city-bar-container"><div class="city-bar" style="width:19%;background:#6B8F71"></div></div>
-      <span class="city-price">$579</span>
-      <span class="city-var up">+1.6%</span>
+
+    <!-- 8. Hermosillo -->
+    <div class="rank-row">
+      <div class="rank-num">8</div>
+      <div class="rank-city">Hermosillo</div>
+      <div class="rank-bar-wrap"><div class="rank-bar" style="width:19.3%;background:#C9A878"></div></div>
+      <div class="rank-price">$579.24</div>
+      <div class="rank-mom rank-positive">+3.35%</div>
     </div>
-    <div class="city-row">
-      <span class="city-rank">15</span>
-      <span class="city-name">Torreon</span>
-      <div class="city-bar-container"><div class="city-bar" style="width:13%;background:#6B8F71"></div></div>
-      <span class="city-price">$573</span>
-      <span class="city-var up">+0.7%</span>
+    <!-- 9. Saltillo -->
+    <div class="rank-row">
+      <div class="rank-num">9</div>
+      <div class="rank-city">Saltillo</div>
+      <div class="rank-bar-wrap"><div class="rank-bar" style="width:16.4%;background:#C0A880"></div></div>
+      <div class="rank-price">$576.04</div>
+      <div class="rank-mom rank-positive">+3.35%</div>
     </div>
-    <div class="city-row">
-      <span class="city-rank">16</span>
-      <span class="city-name">Mexicali</span>
-      <div class="city-bar-container"><div class="city-bar" style="width:8%;background:#4CAF50"></div></div>
-      <span class="city-price">$567</span>
-      <span class="city-var up">+0.9%</span>
+    <!-- 10. Gómez Palacio -->
+    <div class="rank-row">
+      <div class="rank-num">10</div>
+      <div class="rank-city">G. Palacio</div>
+      <div class="rank-bar-wrap"><div class="rank-bar" style="width:14.3%;background:#B0A080"></div></div>
+      <div class="rank-price">$573.74</div>
+      <div class="rank-mom rank-positive">+2.62%</div>
     </div>
-    <div class="city-row cheapest">
-      <span class="city-rank">17</span>
-      <span class="city-name">Monterrey</span>
-      <div class="city-bar-container"><div class="city-bar" style="width:3%;background:#4CAF50"></div></div>
-      <span class="city-price">$561</span>
-      <span class="city-var up">+0.5%</span>
+    <!-- 11. Torreón -->
+    <div class="rank-row">
+      <div class="rank-num">11</div>
+      <div class="rank-city">Torreón</div>
+      <div class="rank-bar-wrap"><div class="rank-bar" style="width:13.2%;background:#A09878"></div></div>
+      <div class="rank-price">$572.54</div>
+      <div class="rank-mom rank-positive">+2.59%</div>
     </div>
-    <div class="city-row cheapest">
-      <span class="city-rank">18</span>
-      <span class="city-name">Apodaca</span>
-      <div class="city-bar-container"><div class="city-bar" style="width:0%;background:#4CAF50"></div></div>
-      <span class="city-price">$558</span>
-      <span class="city-var down">-2.5%</span>
+    <!-- 12. Chihuahua -->
+    <div class="rank-row">
+      <div class="rank-num">12</div>
+      <div class="rank-city">Chihuahua</div>
+      <div class="rank-bar-wrap"><div class="rank-bar" style="width:10.9%;background:#8F9878"></div></div>
+      <div class="rank-price">$570.04</div>
+      <div class="rank-mom rank-positive">+1.34%</div>
+    </div>
+    <!-- 13. Mexicali -->
+    <div class="rank-row">
+      <div class="rank-num">13</div>
+      <div class="rank-city">Mexicali</div>
+      <div class="rank-bar-wrap"><div class="rank-bar" style="width:8.4%;background:#7F9474"></div></div>
+      <div class="rank-price">$567.29</div>
+      <div class="rank-mom rank-positive">+1.38%</div>
+    </div>
+    <!-- 14. Durango -->
+    <div class="rank-row">
+      <div class="rank-num">14</div>
+      <div class="rank-city rank-city-cool">Durango</div>
+      <div class="rank-bar-wrap"><div class="rank-bar" style="width:6.7%;background:#4CAF50"></div></div>
+      <div class="rank-price">$565.39</div>
+      <div class="rank-mom rank-positive">+1.76%</div>
+    </div>
+    <!-- 15. Mazatlán -->
+    <div class="rank-row">
+      <div class="rank-num">15</div>
+      <div class="rank-city rank-city-cool">Mazatlán</div>
+      <div class="rank-bar-wrap"><div class="rank-bar" style="width:4.4%;background:#4CAF50"></div></div>
+      <div class="rank-price">$562.79</div>
+      <div class="rank-mom rank-negative">-0.02%</div>
+    </div>
+    <!-- 16. Monterrey -->
+    <div class="rank-row">
+      <div class="rank-num">16</div>
+      <div class="rank-city rank-city-cool">Monterrey</div>
+      <div class="rank-bar-wrap"><div class="rank-bar" style="width:3.2%;background:#4CAF50"></div></div>
+      <div class="rank-price">$561.49</div>
+      <div class="rank-mom rank-positive">+0.70%</div>
+    </div>
+    <!-- 17. Tijuana -->
+    <div class="rank-row">
+      <div class="rank-num">17</div>
+      <div class="rank-city rank-city-cool">Tijuana</div>
+      <div class="rank-bar-wrap"><div class="rank-bar" style="width:2.7%;background:#4CAF50"></div></div>
+      <div class="rank-price">$560.96</div>
+      <div class="rank-mom rank-positive">+0.50%</div>
+    </div>
+    <!-- 18. Apodaca -->
+    <div class="rank-row">
+      <div class="rank-num">18</div>
+      <div class="rank-city rank-city-cool">Apodaca</div>
+      <div class="rank-bar-wrap"><div class="rank-bar" style="width:0%;background:#4CAF50"></div></div>
+      <div class="rank-price">$557.99</div>
+      <div class="rank-mom rank-negative">-0.50%</div>
     </div>
   </div>
 
-  <div class="divider"></div>
-
-  <!-- PRODUCTS -->
-  <div class="section-title">Que esta subiendo (acumulado sep 25 - abr 26)</div>
-  <div class="product-grid">
+  <!-- 8. PRODUCTS GRID -->
+  <div class="section" style="padding-bottom:0">
+    <div class="section-label">PRODUCTOS DE LA CANASTA</div>
+  </div>
+  <div class="products-grid">
+    <!-- Limón -->
     <div class="product-card hot">
       <div class="product-emoji">🍋</div>
-      <div class="product-name">Limon</div>
+      <div class="product-name">Limón</div>
       <div class="product-price">$25.00</div>
       <div class="product-change up">+53.9%</div>
-      <div class="product-trend">Mas volatil del indice</div>
+      <div class="product-trend">De $16.25 a $25 en 8 meses</div>
     </div>
+    <!-- Cerveza -->
     <div class="product-card hot">
       <div class="product-emoji">🍺</div>
       <div class="product-name">Cerveza</div>
@@ -630,120 +713,139 @@
       <div class="product-change up">+45.3%</div>
       <div class="product-trend">+18.4% solo en abril</div>
     </div>
+    <!-- Chile jalapeño -->
     <div class="product-card hot">
       <div class="product-emoji">🌶️</div>
-      <div class="product-name">Chile jalapeno</div>
+      <div class="product-name">Chile jalapeño</div>
       <div class="product-price">$9.72</div>
       <div class="product-change up">+32.2%</div>
-      <div class="product-trend">Picos estacionales fuertes</div>
+      <div class="product-trend">De $7.36 a $9.72, picos fuertes</div>
     </div>
-    <div class="product-card">
+    <!-- Cebollitas -->
+    <div class="product-card neutral">
       <div class="product-emoji">🧅</div>
       <div class="product-name">Cebollitas</div>
       <div class="product-price">$31.57</div>
       <div class="product-change up">+11.2%</div>
       <div class="product-trend">Subida gradual constante</div>
     </div>
-    <div class="product-card">
+    <!-- Sal -->
+    <div class="product-card neutral">
       <div class="product-emoji">🧂</div>
       <div class="product-name">Sal</div>
       <div class="product-price">$20.24</div>
       <div class="product-change up">+15.7%</div>
-      <div class="product-trend">Alza constante desde ene</div>
+      <div class="product-trend">Alza constante desde enero</div>
     </div>
+    <!-- Tortillas -->
     <div class="product-card cool">
       <div class="product-emoji">🫓</div>
       <div class="product-name">Tortillas</div>
       <div class="product-price">$30.45</div>
-      <div class="product-change neutral">0.0%</div>
-      <div class="product-trend">El mas estable del indice</div>
+      <div class="product-change flat">0.0%</div>
+      <div class="product-trend">El más estable del índice</div>
     </div>
+    <!-- Carne -->
     <div class="product-card cool">
       <div class="product-emoji">🥩</div>
       <div class="product-name">Carne</div>
       <div class="product-price">$266.26</div>
       <div class="product-change down">-2.7%</div>
-      <div class="product-trend">Bajo desde febrero</div>
+      <div class="product-trend">Bajó desde febrero</div>
     </div>
+    <!-- Carbón -->
     <div class="product-card cool">
       <div class="product-emoji">⛽</div>
-      <div class="product-name">Combustible</div>
+      <div class="product-name">Carbón</div>
       <div class="product-price">$97.23</div>
       <div class="product-change down">-9.1%</div>
-      <div class="product-trend">Bajo desde octubre</div>
+      <div class="product-trend">Bajó desde octubre</div>
     </div>
   </div>
 
-  <div class="divider"></div>
-
-  <!-- IAI -->
-  <div class="section-title">% del ingreso para una carne asada</div>
+  <!-- 9. IAI SECTION -->
   <div class="iai-section">
+    <div class="section-label">ÍNDICE AJUSTADO POR INGRESO</div>
+    <div class="iai-title">Índice Ajustado por Ingreso (IAI)</div>
+    <div class="iai-subtitle">Qué porcentaje del ingreso mensual promedio estatal representa una carne asada. IAI &gt; 1.0 = mayor esfuerzo económico que el promedio.</div>
+
+    <div class="iai-header-row">
+      <div class="iai-header-state">Estado</div>
+      <div class="iai-header-bar"></div>
+      <div class="iai-header-pct">% Ingreso</div>
+      <div class="iai-header-iai">IAI</div>
+    </div>
+
+    <!-- Nayarit -->
     <div class="iai-row">
-      <span class="iai-state" style="color:#FF6B4A">Nayarit</span>
+      <div class="iai-state iai-hot">Nayarit</div>
       <div class="iai-bar-wrap"><div class="iai-bar" style="width:100%;background:linear-gradient(90deg,#FF6B4A,#F2994A)"></div></div>
-      <span class="iai-value">2.66%</span>
-      <span class="iai-iai" style="color:#FF6B4A">1.32</span>
+      <div class="iai-pct">2.66%</div>
+      <div class="iai-val iai-hot">1.32</div>
     </div>
+    <!-- Durango -->
     <div class="iai-row">
-      <span class="iai-state">Durango</span>
-      <div class="iai-bar-wrap"><div class="iai-bar" style="width:88%;background:#E0A060"></div></div>
-      <span class="iai-value">2.46%</span>
-      <span class="iai-iai">1.22</span>
+      <div class="iai-state" style="color:#FF8A60">Durango</div>
+      <div class="iai-bar-wrap"><div class="iai-bar" style="width:83.7%;background:linear-gradient(90deg,#FF8A60,#F2994A)"></div></div>
+      <div class="iai-pct">2.46%</div>
+      <div class="iai-val" style="color:#FF8A60">1.22</div>
     </div>
+    <!-- Sinaloa -->
     <div class="iai-row">
-      <span class="iai-state">Sinaloa</span>
-      <div class="iai-bar-wrap"><div class="iai-bar" style="width:74%;background:#E0A060"></div></div>
-      <span class="iai-value">2.17%</span>
-      <span class="iai-iai">1.08</span>
+      <div class="iai-state" style="color:#E0A060">Sinaloa</div>
+      <div class="iai-bar-wrap"><div class="iai-bar" style="width:60.2%;background:#E0A060"></div></div>
+      <div class="iai-pct">2.17%</div>
+      <div class="iai-val" style="color:#E0A060">1.08</div>
     </div>
+    <!-- Chihuahua -->
     <div class="iai-row">
-      <span class="iai-state">Chihuahua</span>
-      <div class="iai-bar-wrap"><div class="iai-bar" style="width:67%;background:#C9A878"></div></div>
-      <span class="iai-value">2.01%</span>
-      <span class="iai-iai">1.00</span>
+      <div class="iai-state" style="color:#C9A878">Chihuahua</div>
+      <div class="iai-bar-wrap"><div class="iai-bar" style="width:47.2%;background:#C9A878"></div></div>
+      <div class="iai-pct">2.01%</div>
+      <div class="iai-val" style="color:#C9A878">1.00</div>
     </div>
+    <!-- Coahuila -->
     <div class="iai-row">
-      <span class="iai-state">Coahuila</span>
-      <div class="iai-bar-wrap"><div class="iai-bar" style="width:65%;background:#C9A878"></div></div>
-      <span class="iai-value">1.97%</span>
-      <span class="iai-iai">0.98</span>
+      <div class="iai-state" style="color:#B0A080">Coahuila</div>
+      <div class="iai-bar-wrap"><div class="iai-bar" style="width:43.9%;background:#B0A080"></div></div>
+      <div class="iai-pct">1.97%</div>
+      <div class="iai-val" style="color:#B0A080">0.98</div>
     </div>
+    <!-- Sonora -->
     <div class="iai-row">
-      <span class="iai-state">Sonora</span>
-      <div class="iai-bar-wrap"><div class="iai-bar" style="width:62%;background:#6B8F71"></div></div>
-      <span class="iai-value">1.91%</span>
-      <span class="iai-iai">0.95</span>
+      <div class="iai-state" style="color:#8F9878">Sonora</div>
+      <div class="iai-bar-wrap"><div class="iai-bar" style="width:39.0%;background:#8F9878"></div></div>
+      <div class="iai-pct">1.91%</div>
+      <div class="iai-val" style="color:#8F9878">0.95</div>
     </div>
+    <!-- B.C. Sur -->
     <div class="iai-row">
-      <span class="iai-state">B.C. Sur</span>
-      <div class="iai-bar-wrap"><div class="iai-bar" style="width:57%;background:#6B8F71"></div></div>
-      <span class="iai-value">1.81%</span>
-      <span class="iai-iai">0.90</span>
+      <div class="iai-state" style="color:#6B8F71">B.C. Sur</div>
+      <div class="iai-bar-wrap"><div class="iai-bar" style="width:30.9%;background:#6B8F71"></div></div>
+      <div class="iai-pct">1.81%</div>
+      <div class="iai-val" style="color:#6B8F71">0.90</div>
     </div>
+    <!-- B. California -->
     <div class="iai-row">
-      <span class="iai-state">B. California</span>
-      <div class="iai-bar-wrap"><div class="iai-bar" style="width:50%;background:#4CAF50"></div></div>
-      <span class="iai-value">1.67%</span>
-      <span class="iai-iai">0.83</span>
+      <div class="iai-state" style="color:#5AA05A">B. California</div>
+      <div class="iai-bar-wrap"><div class="iai-bar" style="width:19.5%;background:#5AA05A"></div></div>
+      <div class="iai-pct">1.67%</div>
+      <div class="iai-val" style="color:#5AA05A">0.83</div>
     </div>
+    <!-- Nuevo León -->
     <div class="iai-row">
-      <span class="iai-state" style="color:#4CAF50">Nuevo Leon</span>
-      <div class="iai-bar-wrap"><div class="iai-bar" style="width:38%;background:#4CAF50"></div></div>
-      <span class="iai-value">1.43%</span>
-      <span class="iai-iai" style="color:#4CAF50">0.71</span>
+      <div class="iai-state iai-cool">Nuevo León</div>
+      <div class="iai-bar-wrap"><div class="iai-bar" style="width:0%;background:#4CAF50"></div></div>
+      <div class="iai-pct">1.43%</div>
+      <div class="iai-val iai-cool">0.71</div>
     </div>
   </div>
 
-  <!-- FOOTER -->
+  <!-- 10. FOOTER -->
   <div class="footer">
     <div class="footer-brand">CELAYA KAPITAL</div>
-    <div class="footer-sub">Indice de Carne Asada (ICA)</div>
-    <div class="footer-method">
-      Precios recolectados los primeros 5 dias de cada mes en Soriana y Walmart (tiendas en linea).<br>
-      18 ciudades en 9 estados del noroeste de Mexico. Canasta para 4 personas: carne, tortillas,<br>
-      cebollitas, chile, cerveza, carbon, limon y sal. Datos desde septiembre 2025.
-    </div>
+    <div class="footer-index">Índice de Carne Asada (ICA)</div>
+    <div class="footer-method">Precios recolectados los primeros 5 días de cada mes en Soriana y Walmart (tiendas en línea). 18 ciudades en 9 estados del noroeste de México. Canasta para 4 personas: carne, tortillas, cebollitas, chile, cerveza, carbón, limón y sal. Datos desde septiembre 2025.</div>
   </div>
 
 </div>
